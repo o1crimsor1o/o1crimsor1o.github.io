@@ -1,14 +1,14 @@
 # Repository Guidelines
 
-This workspace is for the B for Brahmin Tools website. It is awaiting its first website implementation. Follow the conventions below when adding the initial files, then update this guide with the layout and commands contributors can verify.
+This workspace is for the B for Brahmin Tools website. Follow the conventions below and keep this guide in step with the layout and commands.
 
 ## Project Structure
 
-Keep related pages, components, and styles together using the conventions of the chosen framework. Store images, fonts, and other site assets in the framework's designated asset directory. Create a dedicated directory only when there are files to put in it. Document the local entry point and the locations of source files, assets, and tests in the README when the site is scaffolded.
+The static HTML5 homepage and CSS live in `site/`. Store images and fonts in `site/assets/`. Production output is generated in `dist/`.
 
 ## Build, Test, and Development
 
-Build, test, and development commands are pending the initial scaffold. In the first implementation, document how to install dependencies, start the local development server, build the production site, and run any configured checks. Run the documented commands from the repository root before submitting changes.
+No application dependencies are required. Run `make dev` to serve the site with Python 3, `make build` to prepare production files, and `git diff --check` to check whitespace. Run these commands from the repository root.
 
 ## Coding Style and Naming
 
@@ -20,6 +20,6 @@ Once automated checks are configured, follow their file naming conventions and a
 
 ## Commits and Pull Requests
 
-Open pull requests for all changes against `development`. Promote `development` to production when it is ready for release.
+Open pull requests for all changes against `development`. To release, merge `development` into `main`; `.github/workflows/pages.yml` then deploys the site to GitHub Pages at <https://o1crimsor1o.github.io/>.
 
 Use short, imperative commit subjects such as `Add the tools landing page`. Keep each pull request focused and describe the change and how you verified it. Link a related issue when one exists and include screenshots for visible changes.
