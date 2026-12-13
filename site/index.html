@@ -7,6 +7,7 @@
   <title>B for Brahmin | Fallout 76 Tools</title>
   <link rel="icon" href="assets/brahmin-gui-badge.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
+  <script src="screenshots.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -45,7 +46,21 @@
         <article class="tool">
           <p class="platform">Linux · Steam Proton</p>
           <h3>Mod Manager</h3>
-          <p>Organize your mod library, switch profiles, and deploy your setup from a desktop app or terminal.</p>
+          <p>Organize your mods, switch profiles, and deploy your setup from the desktop app or the keyboard-driven terminal interface (TUI). Both apps share the same mod library and settings.</p>
+          <div class="tool-screenshots">
+            <figure>
+              <a href="assets/screenshots/mod-manager-tui.webp" aria-label="View the full-size Mod Manager terminal screenshot">
+                <img src="assets/screenshots/mod-manager-tui.webp" width="1401" height="960" loading="lazy" alt="Terminal dashboard with keyboard shortcuts, mod counts, and health checks.">
+              </a>
+              <figcaption>Terminal interface (TUI)</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/screenshots/mod-manager-desktop.webp" aria-label="View the full-size Mod Manager desktop screenshot">
+                <img src="assets/screenshots/mod-manager-desktop.webp" width="1800" height="416" loading="lazy" alt="Desktop Groups tab showing how to edit which mods belong to the Interface group.">
+              </a>
+              <figcaption>Desktop app</figcaption>
+            </figure>
+          </div>
           <div class="tool-links">
             <a class="tool-action" href="https://github.com/o1crimsor1o/b_for_brahmin/releases" aria-label="Mod Manager releases on GitHub">View releases</a>
             <a href="https://github.com/o1crimsor1o/b_for_brahmin#install" aria-label="Mod Manager installation guide">Install guide</a>
@@ -55,33 +70,68 @@
           <p class="platform">Linux · Windows</p>
           <h3>Item Search</h3>
           <p>Search imported inventory and stash snapshots to find which character has the item or legendary roll you want.</p>
+          <div class="tool-screenshots">
+            <figure>
+              <a href="assets/screenshots/item-search.webp" aria-label="View the full-size Item Search screenshot">
+                <img src="assets/screenshots/item-search.webp" width="1685" height="940" loading="lazy" alt="Item Search results showing inventory and stash counts for three characters.">
+              </a>
+              <figcaption>Inventory and stash search</figcaption>
+            </figure>
+          </div>
           <div class="tool-links">
             <a class="tool-action" href="https://github.com/o1crimsor1o/b_for_item_search/releases" aria-label="Item Search releases on GitHub">View releases</a>
             <a href="https://github.com/o1crimsor1o/b_for_item_search#install" aria-label="Item Search installation guide">Install guide</a>
           </div>
         </article>
-        <article class="tool">
-          <p class="platform">Linux publisher · Windows installer</p>
-          <h3>Publisher &amp; Pack Installer</h3>
-          <p>Publish a mod pack from Linux and give friends a Windows installer they can reopen to get updates.</p>
-          <div class="tool-links">
-            <a class="tool-action" href="https://github.com/o1crimsor1o/b_for_brahmin_downloader/releases" aria-label="Publisher and Pack Installer releases on GitHub">View releases</a>
-            <a href="https://github.com/o1crimsor1o/b_for_brahmin_downloader/blob/development/docs/mod-packs.md" aria-label="Publisher and Pack Installer pack guide">Pack guide</a>
-          </div>
-        </article>
       </div>
+      <section class="admin-tools" aria-labelledby="admin-tools-title">
+        <h3 id="admin-tools-title">Admin tools · Publisher &amp; Pack Installer</h3>
+        <p>Pack maintainers publish and update mod packs from Linux. Players install the packs and get updates with the Windows installer.</p>
+        <div class="tool-screenshots admin-screenshots">
+          <figure>
+            <a href="assets/screenshots/publisher.webp" aria-label="View the Publisher screenshot">
+              <img src="assets/screenshots/publisher.webp" width="1000" height="520" loading="lazy" alt="Publisher controls for opening a pack draft, saving a Windows installer, and managing releases.">
+            </a>
+            <figcaption>Publisher on Linux</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/screenshots/pack-installer.webp" aria-label="View the full-size Pack Installer screenshot">
+              <img src="assets/screenshots/pack-installer.webp" width="956" height="738" loading="lazy" alt="Sample mod pack installer showing the game and configuration folder controls.">
+            </a>
+            <figcaption>Pack Installer preview on Linux</figcaption>
+          </figure>
+        </div>
+        <div class="tool-links">
+          <a href="https://github.com/o1crimsor1o/b_for_brahmin_downloader/releases" aria-label="Publisher and Pack Installer releases on GitHub">View releases</a>
+          <a href="https://github.com/o1crimsor1o/b_for_brahmin_downloader/blob/development/docs/mod-packs.md">Pack guide</a>
+        </div>
+      </section>
     </section>
 
     <section class="about" id="about" aria-labelledby="about-title">
       <div class="wrap about-inner">
         <h2 id="about-title">What is<br>B for Brahmin?</h2>
         <div>
-          <p>B for Brahmin is a fan-made collection of Fallout 76 utilities. It grew out of a Rust port of F76Manager for Linux and Steam Proton. The toolkit now covers mod management, inventory search, and sharing mod packs with friends.</p>
+          <p>B for Brahmin started with a specific need I had while playing Fallout 76 on Linux through Steam Proton. I wanted to manage my mods, find gear across my characters, and share my mod setup with friends. It grew from a Rust port of F76Manager into a fan-made toolkit for all three.</p>
+          <p>This project was built with AI assistance. If you try the Mod Manager, back up your mod setup before deploying changes. If you’d rather skip it, that’s fine too.</p>
           <a href="https://github.com/o1crimsor1o/b_for_brahmin">Explore the original project on GitHub</a>
         </div>
       </div>
     </section>
   </main>
+
+  <dialog class="screenshot-viewer" aria-labelledby="screenshot-title">
+    <div class="screenshot-toolbar">
+      <h2 id="screenshot-title"></h2>
+      <button type="button" class="screenshot-close" aria-label="Close screenshot" autofocus>×</button>
+    </div>
+    <img class="screenshot-preview" alt="">
+    <div class="screenshot-toolbar screenshot-navigation">
+      <button type="button" class="screenshot-previous" aria-label="Previous screenshot">←</button>
+      <span class="screenshot-count"></span>
+      <button type="button" class="screenshot-next" aria-label="Next screenshot">→</button>
+    </div>
+  </dialog>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
