@@ -132,10 +132,18 @@ h1 span { color: var(--pink); }
 }
 .hero-art img { width: 100%; height: auto; filter: drop-shadow(.3rem .6rem .35rem #140c10aa); }
 
+@media (prefers-reduced-motion: no-preference) {
+  .hero-art img { animation: brahmin-bob 2.4s ease-in-out 2; }
+}
+
+@keyframes brahmin-bob {
+  50% { transform: translateY(-.65rem) rotate(-1deg); }
+}
+
 .downloads { padding-block: clamp(2.7rem, 6vw, 5rem); }
 h2 { font-size: clamp(2.75rem, 5vw, 4.5rem); line-height: .98; }
 .download-note { color: var(--muted); margin: .75rem 0 0; }
-.tool-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.tool-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
 .tool {
   display: flex;
   flex-direction: column;
@@ -152,6 +160,55 @@ h2 { font-size: clamp(2.75rem, 5vw, 4.5rem); line-height: .98; }
 .tool-links a:hover, .about a:hover { color: var(--pink); }
 .tool-action { border: 1px solid #a75c70; color: var(--pink); }
 .tool-action:hover { background: #48262b; }
+.tool-screenshots { display: grid; gap: .85rem; width: 100%; margin-bottom: 1rem; }
+.tool-screenshots figure { min-width: 0; margin: 0; }
+.tool-screenshots a { display: block; }
+.tool-screenshots img { width: 100%; height: auto; border: 1px solid var(--line); }
+.tool-screenshots a:hover img { border-color: var(--pink); }
+.tool-screenshots figcaption { margin-top: .35rem; color: var(--muted); font-size: .875rem; }
+.tool-screenshots a { cursor: zoom-in; }
+.screenshot-viewer {
+  width: min(calc(100% - 1.5rem), 82rem);
+  max-width: none;
+  max-height: calc(100dvh - 1.5rem);
+  padding: clamp(.65rem, 2vw, 1.25rem);
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid #a75c70;
+  border-radius: .65rem;
+  box-shadow: 0 1rem 4rem #000a, 0 0 2rem #ff9cba22;
+}
+.screenshot-viewer[open] { display: grid; gap: .75rem; }
+.screenshot-viewer::backdrop { background: #100a0dec; backdrop-filter: blur(7px); }
+.screenshot-toolbar { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.screenshot-toolbar h2 { font-size: clamp(1.2rem, 3vw, 1.8rem); }
+.screenshot-toolbar button {
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  color: var(--pink);
+  background: var(--background);
+  font: 1.5rem/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+.screenshot-toolbar button:hover { background: #48262b; }
+.screenshot-toolbar button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.screenshot-preview { margin-inline: auto; max-height: calc(100dvh - 11rem); object-fit: contain; }
+.screenshot-navigation { justify-content: center; }
+.screenshot-count { min-width: 4.5ch; color: var(--muted); text-align: center; font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: no-preference) {
+  .screenshot-viewer[open] { animation: screenshot-enter .2s ease-out; }
+}
+@keyframes screenshot-enter {
+  from { opacity: 0; transform: translateY(.5rem) scale(.98); }
+}
+.admin-tools { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.admin-tools h3 { font-size: 1.25rem; }
+.admin-tools p { margin: .35rem 0 .55rem; color: var(--muted); }
+.admin-tools a { color: var(--gold); }
+.admin-screenshots { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 40rem; margin-top: .85rem; }
 
 .about { background: var(--surface); border-block: 1px solid var(--line); }
 .about-inner { display: grid; grid-template-columns: 5fr 7fr; gap: 2rem; align-items: center; padding-block: clamp(2.7rem, 6vw, 5rem); }
@@ -159,10 +216,6 @@ h2 { font-size: clamp(2.75rem, 5vw, 4.5rem); line-height: .98; }
 .about p { max-width: 59ch; margin: 0 0 .8rem; color: var(--muted); font-size: 1.125rem; }
 .about a { color: var(--gold); font-weight: 650; }
 .footer-inner p { color: var(--muted); margin: 0; font-size: .875rem; }
-
-@media (max-width: 900px) {
-  .tool-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
 
 @media (max-width: 760px) {
   .hero-inner { grid-template-columns: 1fr; gap: 2rem; padding-block: 2.75rem 1.5rem; }
@@ -174,6 +227,7 @@ h2 { font-size: clamp(2.75rem, 5vw, 4.5rem); line-height: .98; }
 @media (max-width: 550px) {
   .wrap { width: calc(100% - 2rem); }
   .tool-grid { grid-template-columns: 1fr; }
+  .admin-screenshots { grid-template-columns: 1fr; }
   .brand { font-size: 1.05rem; }
   .brand img { width: 36px; height: 36px; }
   .footer-inner { flex-wrap: wrap; justify-content: flex-start; padding-block: .75rem; gap: .3rem 1rem; }
