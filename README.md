@@ -1,6 +1,6 @@
 # B for Brahmin Tools website
 
-The HTML5 homepage introduces the B for Brahmin toolkit for Fallout 76 and links to the tools' GitHub releases and installation guides. Release links may require access to the corresponding GitHub repository.
+The HTML5 homepage introduces the B for Brahmin toolkit for Fallout 76 and links to the tools' GitHub releases and installation guides. B for Bundle has no release yet, so its card links to the repository and its build guide. Release links may require access to the corresponding GitHub repository.
 
 ## Develop locally
 
@@ -14,6 +14,7 @@ Install Make and Python 3 if they are missing. The website has no package depend
 
 - `site/index.html` contains the homepage, navigation, and release links.
 - `site/styles.css` defines the responsive layout and typography.
+- `site/screenshots.js` opens the tool screenshots in a viewer. The images are in `site/assets/screenshots/`.
 - `site/assets/` contains the badge and web exports of the cargo artwork from the B for Brahmin branding repository (`70b1417`), with the Fira Sans Condensed font and its license.
 
 ## Deploy
