@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="B for Brahmin makes tools for Fallout 76 players. Manage mods, find gear across characters, and share mod packs.">
+  <meta name="description" content="B for Brahmin makes tools for Fallout 76 players. Manage mods, bundle loose files into one archive, find gear across characters, and share mod packs.">
   <title>B for Brahmin | Fallout 76 Tools</title>
   <link rel="icon" href="assets/brahmin-gui-badge.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
@@ -41,7 +41,7 @@
 
     <section class="downloads wrap" id="downloads" aria-labelledby="downloads-title">
       <h2 id="downloads-title">Downloads</h2>
-      <p class="download-note">Release files and installation guides are on GitHub. You may need repository access to open them.</p>
+      <p class="download-note">Release files and installation guides are on GitHub. You may need repository access to open them. B for Bundle has no release yet, so you build it from source.</p>
       <div class="tool-grid">
         <article class="tool">
           <p class="platform">Linux · Steam Proton</p>
@@ -56,7 +56,7 @@
             </figure>
             <figure>
               <a href="assets/screenshots/mod-manager-desktop.webp" aria-label="View the full-size Mod Manager desktop screenshot">
-                <img src="assets/screenshots/mod-manager-desktop.webp" width="1800" height="416" loading="lazy" alt="Desktop Groups tab showing how to edit which mods belong to the Interface group.">
+                <img src="assets/screenshots/mod-manager-desktop.webp" width="1800" height="430" loading="lazy" alt="Desktop Groups tab showing how to edit which mods belong to the Interface group.">
               </a>
               <figcaption>Desktop app</figcaption>
             </figure>
@@ -81,6 +81,23 @@
           <div class="tool-links">
             <a class="tool-action" href="https://github.com/o1crimsor1o/b_for_item_search/releases" aria-label="Item Search releases on GitHub">View releases</a>
             <a href="https://github.com/o1crimsor1o/b_for_item_search#install" aria-label="Item Search installation guide">Install guide</a>
+          </div>
+        </article>
+        <article class="tool tool-wide">
+          <p class="platform">Linux · Windows</p>
+          <h3>B for Bundle</h3>
+          <p>Pack several loose-file mods into one shared BA2 archive. Put the mods in load order, check which files override each other, then build. Your mod folders are only read, and you can save the recipe to rebuild later.</p>
+          <div class="tool-screenshots">
+            <figure>
+              <a href="assets/screenshots/bundle.webp" aria-label="View the full-size B for Bundle screenshot">
+                <img src="assets/screenshots/bundle.webp" width="900" height="430" loading="lazy" alt="B for Bundle listing three sample mod folders in load order, with the file count and one overridden file.">
+              </a>
+              <figcaption>Bundle recipe and contents check</figcaption>
+            </figure>
+          </div>
+          <div class="tool-links">
+            <a class="tool-action" href="https://github.com/o1crimsor1o/b_for_bundle" aria-label="B for Bundle source on GitHub">View on GitHub</a>
+            <a href="https://github.com/o1crimsor1o/b_for_bundle#build-from-source" aria-label="B for Bundle build guide">Build guide</a>
           </div>
         </article>
       </div>
