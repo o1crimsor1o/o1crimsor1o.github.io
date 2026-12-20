@@ -1,6 +1,6 @@
 # B for Brahmin Tools website
 
-The HTML5 homepage introduces the B for Brahmin toolkit for Fallout 76 and links to the tools' GitHub releases and installation guides. B for Bundle has no release yet, so its card links to the repository and its build guide. Release links may require access to the corresponding GitHub repository.
+The HTML5 homepage introduces the B for Brahmin toolkit for Fallout 76 and links to the tools' GitHub releases and installation guides. Release links may require access to the corresponding GitHub repository.
 
 ## Develop locally
 
